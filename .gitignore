@@ -1,0 +1,7 @@
+/build/
+/output/
+/hover
+/hover.exe
+*.obj
+__pycache__/
+.DS_Store

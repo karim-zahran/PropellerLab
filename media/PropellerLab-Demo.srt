@@ -1,0 +1,34 @@
+1
+00:00:00,000 --> 00:00:04,999
+Wider blades. Less power?
+Three 254 mm rotors are compared at 4.80 N of thrust each.
+
+2
+00:00:05,000 --> 00:00:11,999
+The C++ model changes blade width over the outer 30% of the radius.
+Near 90% radius the three chords are 11.96, 12.79 and 13.63 mm.
+
+3
+00:00:12,000 --> 00:00:16,199
+The C++ model calculates shaft power from speed and torque.
+It sums the thrust from sections along the blades.
+
+4
+00:00:16,200 --> 00:00:20,999
+The solver adjusts RPM until it meets the target and writes
+thrust, RPM, shaft torque and power for each geometry.
+
+5
+00:00:21,000 --> 00:00:26,999
+The wider blade turns more slowly and needs more torque.
+The predicted power spread is only 0.08 W.
+
+6
+00:00:27,000 --> 00:00:32,999
+The reference model predicts 14 to 18 percent higher RPM
+than four bench measurements. A power advantage is unproven.
+
+7
+00:00:33,000 --> 00:00:39,999
+The exported sections generate three STEP solids.
+Open cad/Propeller_Reference.step in SolidWorks to inspect the blades.
